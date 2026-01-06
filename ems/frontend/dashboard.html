@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EMS Assistant</title>
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <h2>EMS Assistant</h2>
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <div class="main-wrapper">
+    <div class="chat-container">
+      <div id="chatWindow" class="chat-window"></div>
+
+      <div class="input-area">
+        <input id="chatInput" type="text" placeholder="Type your query..." autocomplete="off">
+        <button id="sendBtn" class="send-btn">➤</button>
+      </div>
+    </div>
+
+    <div id="debugPanel" class="debug-panel hidden">
+      <h3>🛠 Debug Console</h3>
+      <pre id="debugOutput">(No logs yet)</pre>
+    </div>
+  </div>
+
+  <script src="js/chat.js"></script>
+</body>
+</html>
